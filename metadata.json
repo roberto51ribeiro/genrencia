@@ -1,0 +1,7 @@
+{
+  "name": "Gerência 88.44.112",
+  "description": "Uma aplicação web completa para gerenciamento de restaurantes. Organize, audite e otimize tarefas, controle horários e ponto, gere relatórios e mantenha a equipe alinhada com eficiência e profissionalismo.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
